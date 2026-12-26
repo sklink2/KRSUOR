@@ -1,0 +1,1577 @@
+[
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "General Provisions",
+    "OrdinanceName" : "Police officer’s signal",
+    "OrdinanceNumber" : "70.04",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14529"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "General Provisions",
+    "OrdinanceName" : "Playing in streets",
+    "OrdinanceNumber" : "70.20",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14533"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "General Provisions",
+    "OrdinanceName" : "Riding on sidewalks",
+    "OrdinanceNumber" : "70.35",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14544"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "General Provisions",
+    "OrdinanceName" : "Bicycle helmets required",
+    "OrdinanceNumber" : "70.37",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14550"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Traffic Rules",
+    "OrdinanceName" : "Disobeying traffic signs or signals",
+    "OrdinanceNumber" : "71.03",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14596"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Traffic Rules",
+    "OrdinanceName" : "Event street closures",
+    "OrdinanceNumber" : "71.06",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14605"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Traffic Rules",
+    "OrdinanceName" : "Defacing traffic signs",
+    "OrdinanceNumber" : "71.10",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14619"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Traffic Rules",
+    "OrdinanceName" : "Unofficial traffic signs",
+    "OrdinanceNumber" : "71.11",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14622"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Traffic Rules",
+    "OrdinanceName" : "Operation on floodwall",
+    "OrdinanceNumber" : "71.25",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14626"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Traffic Rules",
+    "OrdinanceName" : "Speed limits",
+    "OrdinanceNumber" : "71.26",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14631"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Traffic Rules",
+    "OrdinanceName" : "Right-of-way at alleys and driveways",
+    "OrdinanceNumber" : "71.27",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14636"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Traffic Rules",
+    "OrdinanceName" : "Emerging from alleys or driveways",
+    "OrdinanceNumber" : "71.28",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14639"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Traffic Rules",
+    "OrdinanceName" : "Driving over new pavement",
+    "OrdinanceNumber" : "71.29",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14642"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Traffic Rules",
+    "OrdinanceName" : "Truck route",
+    "OrdinanceNumber" : "71.45",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14646"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Traffic Rules",
+    "OrdinanceName" : "Truck equipment",
+    "OrdinanceNumber" : "71.46",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14658"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Loading zones",
+    "OrdinanceNumber" : "72.02",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14721"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Parking at curb",
+    "OrdinanceNumber" : "72.03",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14725"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Parking vehicles for sale",
+    "OrdinanceNumber" : "72.04",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14728"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Stopping or repairing vehicles on the street",
+    "OrdinanceNumber" : "72.05",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14731"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Parking trucks on streets",
+    "OrdinanceNumber" : "72.06",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14736"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Parking prohibited at specific locations",
+    "OrdinanceNumber" : "72.07",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14744"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Establishing bus stops; parking therein",
+    "OrdinanceNumber" : "72.08",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14761"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Buses parking on streets",
+    "OrdinanceNumber" : "72.09",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14766"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Parking time zones",
+    "OrdinanceNumber" : "72.10",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14769"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Parking hazard",
+    "OrdinanceNumber" : "72.11",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14773"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Special registration plates and privileges for handicapped persons",
+    "OrdinanceNumber" : "72.12",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14788"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Parking during street cleaning",
+    "OrdinanceNumber" : "72.13",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14795"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Improper or expired registration",
+    "OrdinanceNumber" : "72.14",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14798"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Parking direction",
+    "OrdinanceNumber" : "72.15",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14801"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "No parking zones",
+    "OrdinanceNumber" : "72.16",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14804"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Payment of meters",
+    "OrdinanceNumber" : "72.36",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14827"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Overtime prohibited",
+    "OrdinanceNumber" : "72.37",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14830"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Free use for loading and unloading",
+    "OrdinanceNumber" : "72.38",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14833"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Tampering",
+    "OrdinanceNumber" : "72.39",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14838"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "False personation",
+    "OrdinanceNumber" : "72.50",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14845"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Impoundment or immobilization of vehicles",
+    "OrdinanceNumber" : "72.53",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14856"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Parking Regulations",
+    "OrdinanceName" : "Parking citations enforcement hearing board/officers",
+    "OrdinanceNumber" : "72.55",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14869"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Parades/special Events/outdoor Demonstrations",
+    "OrdinanceName" : "Permit required; exceptions",
+    "OrdinanceNumber" : "74.03",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14937"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Parades/special Events/outdoor Demonstrations",
+    "OrdinanceName" : "Contents of permit application",
+    "OrdinanceNumber" : "74.10",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14968"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Parades/special Events/outdoor Demonstrations",
+    "OrdinanceName" : "Duties of the permit holder; possession of permit",
+    "OrdinanceNumber" : "74.12",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14991"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Parades/special Events/outdoor Demonstrations",
+    "OrdinanceName" : "Public conduct during parades",
+    "OrdinanceNumber" : "74.13",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14994"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Parades/special Events/outdoor Demonstrations",
+    "OrdinanceName" : "Performance bond/rental fees",
+    "OrdinanceNumber" : "74.14",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-14999"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Parades/special Events/outdoor Demonstrations",
+    "OrdinanceName" : "Insurance, hold harmless agreement and security plan required",
+    "OrdinanceNumber" : "74.15",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15002"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Parades/special Events/outdoor Demonstrations",
+    "OrdinanceName" : "Notices",
+    "OrdinanceNumber" : "74.16",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15006"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Parades/special Events/outdoor Demonstrations",
+    "OrdinanceName" : "Other permits required",
+    "OrdinanceNumber" : "74.18",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15010"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Parades/special Events/outdoor Demonstrations",
+    "OrdinanceName" : "Banners across streets",
+    "OrdinanceNumber" : "74.20",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15015"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Smoke Detectors",
+    "OrdinanceName" : "Type and placement",
+    "OrdinanceNumber" : "90.03",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15081"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Smoke Detectors",
+    "OrdinanceName" : "Providing, installing and maintaining smoke detectors",
+    "OrdinanceNumber" : "90.04",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15094"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Smoke Detectors",
+    "OrdinanceName" : "Lock sprinkler cap system",
+    "OrdinanceNumber" : "90.10",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15117"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Smoke Detectors",
+    "OrdinanceName" : "Key lock box system",
+    "OrdinanceNumber" : "90.20",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15134"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Fire Prevention and Control; Fireworks",
+    "OrdinanceName" : "Open burning; permit required; exception",
+    "OrdinanceNumber" : "91.01",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15168"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Fire Prevention and Control; Fireworks",
+    "OrdinanceName" : "Fire lanes and hydrants; placement",
+    "OrdinanceNumber" : "91.02",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15174"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Fire Prevention and Control; Fireworks",
+    "OrdinanceName" : "Standards of safety",
+    "OrdinanceNumber" : "91.15",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15191"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Fire Prevention and Control; Fireworks",
+    "OrdinanceName" : "Prohibited conduct",
+    "OrdinanceNumber" : "91.31",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-22339"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Fire Prevention and Control; Fireworks",
+    "OrdinanceName" : "Personal consumer usage",
+    "OrdinanceNumber" : "91.33",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-22349"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Fire Prevention and Control; Fireworks",
+    "OrdinanceName" : "Age and time restrictions",
+    "OrdinanceNumber" : "91.34",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-22353"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Boats and Watercraft; Riverfront Area",
+    "OrdinanceName" : "Securing watercraft",
+    "OrdinanceNumber" : "92.03",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15248"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Boats and Watercraft; Riverfront Area",
+    "OrdinanceName" : "City manager’s determination",
+    "OrdinanceNumber" : "92.04",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15251"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Boats and Watercraft; Riverfront Area",
+    "OrdinanceName" : "Parking boats or vessels",
+    "OrdinanceNumber" : "92.05",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15254"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Boats and Watercraft; Riverfront Area",
+    "OrdinanceName" : "Impounding vessels",
+    "OrdinanceNumber" : "92.08",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15267"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Boats and Watercraft; Riverfront Area",
+    "OrdinanceName" : "Permit requirements",
+    "OrdinanceNumber" : "92.26",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15279"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Boats and Watercraft; Riverfront Area",
+    "OrdinanceName" : "Rules and regulations",
+    "OrdinanceNumber" : "92.27",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15287"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Protection of public",
+    "OrdinanceNumber" : "93.03",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15363"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Street and curb cuts; utility cut repairs; application; permit and fee",
+    "OrdinanceNumber" : "93.04",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15366"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Notice to repair",
+    "OrdinanceNumber" : "93.25",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15390"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Billing; interest",
+    "OrdinanceNumber" : "93.27",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15436"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Installation of stopboxes, cellar doors",
+    "OrdinanceNumber" : "93.29",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15441"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Rejection of materials",
+    "OrdinanceNumber" : "93.31",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15449"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Excavations — permit required",
+    "OrdinanceNumber" : "93.50",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15454"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Application",
+    "OrdinanceNumber" : "93.51",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15457"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Emergency repairs",
+    "OrdinanceNumber" : "93.57",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15479"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Annual, blank permits prohibited",
+    "OrdinanceNumber" : "93.58",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15482"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Goods and merchandise on sidewalks",
+    "OrdinanceNumber" : "93.61",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15489"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Offenses — prohibitions",
+    "OrdinanceNumber" : "93.62",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15498"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Outdoor dining and/or drinking upon city sidewalks and/or rights-of-way",
+    "OrdinanceNumber" : "93.63",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15503"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Cleaning sidewalks of debris",
+    "OrdinanceNumber" : "93.64",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15511"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Size and installation",
+    "OrdinanceNumber" : "93.76",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15523"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Permission required for placement",
+    "OrdinanceNumber" : "93.77",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15532"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Modular newsrack placement and prohibitions",
+    "OrdinanceNumber" : "93.78",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15534"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Placement of newsracks — prohibitions",
+    "OrdinanceNumber" : "93.79",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15538"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Maintenance and removal",
+    "OrdinanceNumber" : "93.80",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15550"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Indemnification",
+    "OrdinanceNumber" : "93.81",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15555"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Streets and Sidewalks",
+    "OrdinanceName" : "Compliance",
+    "OrdinanceNumber" : "93.83",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15561"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Trees",
+    "OrdinanceName" : "General responsibilities and requirements",
+    "OrdinanceNumber" : "94.06",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15621"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Trees",
+    "OrdinanceName" : "Trees — prohibitions",
+    "OrdinanceNumber" : "94.07",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-21466"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Trees",
+    "OrdinanceName" : "Damage",
+    "OrdinanceNumber" : "94.08",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-21474"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Trees",
+    "OrdinanceName" : "Maintenance",
+    "OrdinanceNumber" : "94.09",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-21490"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Trees",
+    "OrdinanceName" : "Invasive species",
+    "OrdinanceNumber" : "94.10",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-21503"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Trees",
+    "OrdinanceName" : "Permission requirement",
+    "OrdinanceNumber" : "94.12",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-21519"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Trees",
+    "OrdinanceName" : "Tree fund",
+    "OrdinanceNumber" : "94.13",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-21533"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Trees",
+    "OrdinanceName" : "Violations; enforcement",
+    "OrdinanceNumber" : "94.14",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-21542"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Explosives and Blasting Agents",
+    "OrdinanceName" : "Exclusions",
+    "OrdinanceNumber" : "95.02",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15636"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Explosives and Blasting Agents",
+    "OrdinanceName" : "Blasting permit required; fee; conditions",
+    "OrdinanceNumber" : "95.04",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15647"
+  },
+  {
+    "Category" : "Animals",
+    "Chapter" : "Animals",
+    "OrdinanceName" : "Possession of livestock, wild, exotic, undomesticated animals and reptiles",
+    "OrdinanceNumber" : "96.02",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15700"
+  },
+  {
+    "Category" : "Animals",
+    "Chapter" : "Animals",
+    "OrdinanceName" : "Protection of baby fowl",
+    "OrdinanceNumber" : "96.04",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15706"
+  },
+  {
+    "Category" : "Animals",
+    "Chapter" : "Animals",
+    "OrdinanceName" : "Cruelty to fowl",
+    "OrdinanceNumber" : "96.05",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15709"
+  },
+  {
+    "Category" : "Animals",
+    "Chapter" : "Animals",
+    "OrdinanceName" : "Cruelty to animals generally",
+    "OrdinanceNumber" : "96.06",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15712"
+  },
+  {
+    "Category" : "Animals",
+    "Chapter" : "Animals",
+    "OrdinanceName" : "Trapping animals",
+    "OrdinanceNumber" : "96.07",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15715"
+  },
+  {
+    "Category" : "Animals",
+    "Chapter" : "Animals",
+    "OrdinanceName" : "Cats running at large",
+    "OrdinanceNumber" : "96.08",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15720"
+  },
+  {
+    "Category" : "Animals",
+    "Chapter" : "Animals",
+    "OrdinanceName" : "General regulations",
+    "OrdinanceNumber" : "96.41",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15755"
+  },
+  {
+    "Category" : "Animals",
+    "Chapter" : "Animals",
+    "OrdinanceName" : "License and registration requirements",
+    "OrdinanceNumber" : "96.42",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15786"
+  },
+  {
+    "Category" : "Animals",
+    "Chapter" : "Animals",
+    "OrdinanceName" : "Animal control officer to take possession; inspection for license",
+    "OrdinanceNumber" : "96.43",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15807"
+  },
+  {
+    "Category" : "Animals",
+    "Chapter" : "Animals",
+    "OrdinanceName" : "Impoundment and redemption; fees",
+    "OrdinanceNumber" : "96.44",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15813"
+  },
+  {
+    "Category" : "Animals",
+    "Chapter" : "Animals",
+    "OrdinanceName" : "Removal of excrement",
+    "OrdinanceNumber" : "96.45",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15823"
+  },
+  {
+    "Category" : "Animals",
+    "Chapter" : "Animals",
+    "OrdinanceName" : "Rabid dogs",
+    "OrdinanceNumber" : "96.46",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15827"
+  },
+  {
+    "Category" : "Animals",
+    "Chapter" : "Animals",
+    "OrdinanceName" : "Standards",
+    "OrdinanceNumber" : "96.61",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15839"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Solid Waste; Litter Control",
+    "OrdinanceName" : "Littering generally",
+    "OrdinanceNumber" : "97.11",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15919"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Solid Waste; Litter Control",
+    "OrdinanceName" : "Litter and solid waste",
+    "OrdinanceNumber" : "97.12",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15922"
+  },
+  {
+    "Category" : "Animals",
+    "Chapter" : "Solid Waste; Litter Control",
+    "OrdinanceName" : "Dead animals",
+    "OrdinanceNumber" : "97.13",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15925"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Solid Waste; Litter Control",
+    "OrdinanceName" : "Sharp and infected wastes regulated",
+    "OrdinanceNumber" : "97.14",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15927"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Solid Waste; Litter Control",
+    "OrdinanceName" : "Prohibitions concerning litter",
+    "OrdinanceNumber" : "97.22",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15945"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Solid Waste; Litter Control",
+    "OrdinanceName" : "Specific acts prohibited",
+    "OrdinanceNumber" : "97.23",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15951"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Solid Waste; Litter Control",
+    "OrdinanceName" : "Litter receptacles",
+    "OrdinanceNumber" : "97.24",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15959"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Solid Waste; Litter Control",
+    "OrdinanceName" : "Removal of litter",
+    "OrdinanceNumber" : "97.25",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15967"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Solid Waste; Litter Control",
+    "OrdinanceName" : "Solid waste collection",
+    "OrdinanceNumber" : "97.26",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15976"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Solid Waste; Litter Control",
+    "OrdinanceName" : "Building debris",
+    "OrdinanceNumber" : "97.27",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15994"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Solid Waste; Litter Control",
+    "OrdinanceName" : "Heavy users",
+    "OrdinanceNumber" : "97.28",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-15998"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Solid Waste; Litter Control",
+    "OrdinanceName" : "Industrial and hazardous waste; removal by owner",
+    "OrdinanceNumber" : "97.29",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16004"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Solid Waste; Litter Control",
+    "OrdinanceName" : "Application",
+    "OrdinanceNumber" : "97.45",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16014"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Solid Waste; Litter Control",
+    "OrdinanceName" : "Assessment",
+    "OrdinanceNumber" : "97.47",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16022"
+  },
+  {
+    "Category" : "Housing",
+    "Chapter" : "Abatement of Nuisances",
+    "OrdinanceName" : "Prohibited accumulations",
+    "OrdinanceNumber" : "98.01",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16050"
+  },
+  {
+    "Category" : "Housing",
+    "Chapter" : "Abatement of Nuisances",
+    "OrdinanceName" : "Abatement by city",
+    "OrdinanceNumber" : "98.05",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16068"
+  },
+  {
+    "Category" : "Housing",
+    "Chapter" : "Abatement of Nuisances",
+    "OrdinanceName" : "City's cost declared a lien",
+    "OrdinanceNumber" : "98.06",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16071"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Rental Dwelling License",
+    "OrdinanceName" : "Applicability; exemptions",
+    "OrdinanceNumber" : "99.02",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16109"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Rental Dwelling License",
+    "OrdinanceName" : "Rental Dwelling License — license required",
+    "OrdinanceNumber" : "99.03",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16114"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Rental Dwelling License",
+    "OrdinanceName" : "Application",
+    "OrdinanceNumber" : "99.05",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16121"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Rental Dwelling License",
+    "OrdinanceName" : "Licensing standards and conditions",
+    "OrdinanceNumber" : "99.07",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16143"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Rental Dwelling License",
+    "OrdinanceName" : "Duration; pay date; expiration; renewal",
+    "OrdinanceNumber" : "99.09",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16159"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Rental Dwelling License",
+    "OrdinanceName" : "Inspection guidelines",
+    "OrdinanceNumber" : "99.10",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16162"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Rental Dwelling License",
+    "OrdinanceName" : "Reinstatement fee",
+    "OrdinanceNumber" : "99.15",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16186"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Rental Dwelling License",
+    "OrdinanceName" : "Duties of licensee",
+    "OrdinanceNumber" : "99.18",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16202"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Rental Dwelling License",
+    "OrdinanceName" : "Conduct on licensed premises",
+    "OrdinanceNumber" : "99.19",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16206"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Noise Control",
+    "OrdinanceName" : "Permit requirement",
+    "OrdinanceNumber" : "100.02",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16238"
+  },
+  {
+    "Category" : "Noise",
+    "Chapter" : "Noise Control",
+    "OrdinanceName" : "Applicability",
+    "OrdinanceNumber" : "100.04",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16255"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Registration of Vacant Residential Property",
+    "OrdinanceName" : "Registration",
+    "OrdinanceNumber" : "101.03",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16281"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Prohibited Discriminatory Actions",
+    "OrdinanceName" : "Unlawful practices in public accommodations",
+    "OrdinanceNumber" : "102.04",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-21614"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Prohibited Discriminatory Actions",
+    "OrdinanceName" : "Unlawful practices in employment",
+    "OrdinanceNumber" : "102.05",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-21622"
+  },
+  {
+    "Category" : "Housing",
+    "Chapter" : "Prohibited Discriminatory Actions",
+    "OrdinanceName" : "Unlawful housing practices",
+    "OrdinanceNumber" : "102.06",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-21640"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Prohibited Discriminatory Actions",
+    "OrdinanceName" : "Block busting",
+    "OrdinanceNumber" : "102.07",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-21665"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Prohibited Discriminatory Actions",
+    "OrdinanceName" : "General exception",
+    "OrdinanceNumber" : "102.08",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-21671"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Prohibited Discriminatory Actions",
+    "OrdinanceName" : "Referrals to u.s. equal employment opportunity commission",
+    "OrdinanceNumber" : "102.10",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-21677"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Prohibited Discriminatory Actions",
+    "OrdinanceName" : "Unlawful acts",
+    "OrdinanceNumber" : "102.14",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-21728"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Murals",
+    "OrdinanceName" : "Location; placement standards; restrictions; requirements",
+    "OrdinanceNumber" : "103.04",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-23480"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Murals",
+    "OrdinanceName" : "Design standards",
+    "OrdinanceNumber" : "103.05",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-23514"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Murals",
+    "OrdinanceName" : "Maintenance",
+    "OrdinanceNumber" : "103.06",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-23530"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Murals",
+    "OrdinanceName" : "Murals located on non-building structures",
+    "OrdinanceNumber" : "103.09",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-23580"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Sexually Oriented Businesses",
+    "OrdinanceName" : "Requirements for sexually oriented cabaret",
+    "OrdinanceNumber" : "110.04",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16414"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Sexually Oriented Businesses",
+    "OrdinanceName" : "License requirement",
+    "OrdinanceNumber" : "110.06",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16426"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Sexually Oriented Businesses",
+    "OrdinanceName" : "Qualifications for obtaining license",
+    "OrdinanceNumber" : "110.09",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16433"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Sexually Oriented Businesses",
+    "OrdinanceName" : "Additional information required on application for service oriented escort bureau",
+    "OrdinanceNumber" : "110.11",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16449"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Sexually Oriented Businesses",
+    "OrdinanceName" : "Additional duties for service oriented escort bureaus",
+    "OrdinanceNumber" : "110.12",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16457"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Sexually Oriented Businesses",
+    "OrdinanceName" : "Registration; photographing and fingerprinting employees",
+    "OrdinanceNumber" : "110.13",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16463"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Sexually Oriented Businesses",
+    "OrdinanceName" : "Furnishment of clear view",
+    "OrdinanceNumber" : "110.14",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16472"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Sexually Oriented Businesses",
+    "OrdinanceName" : "Performance standards",
+    "OrdinanceNumber" : "110.18",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16515"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Sexually Oriented Businesses",
+    "OrdinanceName" : "Restrictions on advertisement",
+    "OrdinanceNumber" : "110.19",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16531"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Sexually Oriented Businesses",
+    "OrdinanceName" : "Approval or denial of license",
+    "OrdinanceNumber" : "110.20",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16539"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Alcoholic Beverages",
+    "OrdinanceName" : "Hours and days of operation",
+    "OrdinanceNumber" : "111.03",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16596"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Alcoholic Beverages",
+    "OrdinanceName" : "Employee requirements",
+    "OrdinanceNumber" : "111.05",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-22381"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Alcoholic Beverages",
+    "OrdinanceName" : "Removal of alcoholic beverages from licensed premises",
+    "OrdinanceNumber" : "111.06",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16616"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Alcoholic Beverages",
+    "OrdinanceName" : "Foreign state officers restriction",
+    "OrdinanceNumber" : "111.07",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16631"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Alcoholic Beverages",
+    "OrdinanceName" : "Consumption of alcoholic beverages by employees",
+    "OrdinanceNumber" : "111.08",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16636"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Alcoholic Beverages",
+    "OrdinanceName" : "Floor plan required to be filed",
+    "OrdinanceNumber" : "111.09",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16639"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Alcoholic Beverages",
+    "OrdinanceName" : "Retail premises to furnish clear view",
+    "OrdinanceNumber" : "111.10",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16644"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Alcoholic Beverages",
+    "OrdinanceName" : "Possession of alcoholic beverages in open containers",
+    "OrdinanceNumber" : "111.13",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16659"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Alcoholic Beverages",
+    "OrdinanceName" : "Ancillary sale prohibited",
+    "OrdinanceNumber" : "111.14",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-21764"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Alcoholic Beverages",
+    "OrdinanceName" : "Requirement",
+    "OrdinanceNumber" : "111.25",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16666"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Alcoholic Beverages",
+    "OrdinanceName" : "Businesses authorized by distilled spirit and wine licenses",
+    "OrdinanceNumber" : "111.27",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16687"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Alcoholic Beverages",
+    "OrdinanceName" : "Newport entertainment district",
+    "OrdinanceNumber" : "111.36",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-22890"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Alcoholic Beverages",
+    "OrdinanceName" : "Application; original license; renewal and dormant licenses",
+    "OrdinanceNumber" : "111.50",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16757"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Alcoholic Beverages",
+    "OrdinanceName" : "Proration",
+    "OrdinanceNumber" : "111.53",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16794"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Alcoholic Beverages",
+    "OrdinanceName" : "Denial to delinquent taxpayers",
+    "OrdinanceNumber" : "111.55",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16802"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Alcoholic Beverages",
+    "OrdinanceName" : "Transfers and name changes; fees",
+    "OrdinanceNumber" : "111.56",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16805"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Alcoholic Beverages",
+    "OrdinanceName" : "Extended hours license",
+    "OrdinanceNumber" : "111.58",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16813"
+  },
+  {
+    "Category" : "Animals",
+    "Chapter" : "Amusements",
+    "OrdinanceName" : "Horse-drawn vehicles; carriage businesses",
+    "OrdinanceNumber" : "113.01",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-16868"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Amusements",
+    "OrdinanceName" : "Permit required of proprietor",
+    "OrdinanceNumber" : "113.24",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17008"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Amusements",
+    "OrdinanceName" : "Application requirements",
+    "OrdinanceNumber" : "113.26",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17021"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Amusements",
+    "OrdinanceName" : "Reasons for denial of permit",
+    "OrdinanceNumber" : "113.28",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17044"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Amusements",
+    "OrdinanceName" : "Responsibilities of proprietor",
+    "OrdinanceNumber" : "113.31",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17057"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Amusements",
+    "OrdinanceName" : "General regulations",
+    "OrdinanceNumber" : "113.32",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17069"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Amusements",
+    "OrdinanceName" : "Hours of operation",
+    "OrdinanceNumber" : "113.33",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17080"
+  },
+  {
+    "Category" : "Minors",
+    "Chapter" : "Amusements",
+    "OrdinanceName" : "Obligation of proprietor not to allow operation by minors",
+    "OrdinanceNumber" : "113.34",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17083"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Charitable Solicitations",
+    "OrdinanceName" : "Charitable solicitations",
+    "OrdinanceNumber" : "114.01",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17097"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Gold and Silver Exchanges",
+    "OrdinanceName" : "Daily reports required",
+    "OrdinanceNumber" : "116.02",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17130"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Gold and Silver Exchanges",
+    "OrdinanceName" : "Records required; inspections",
+    "OrdinanceNumber" : "116.03",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17139"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Gold and Silver Exchanges",
+    "OrdinanceName" : "Posting of business sign required",
+    "OrdinanceNumber" : "116.04",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17142"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Gold and Silver Exchanges",
+    "OrdinanceName" : "Tagging merchandise; restrictions on resale",
+    "OrdinanceNumber" : "116.05",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17145"
+  },
+  {
+    "Category" : "Minors",
+    "Chapter" : "Gold and Silver Exchanges",
+    "OrdinanceName" : "Dealing with minors",
+    "OrdinanceNumber" : "116.06",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17148"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Gold and Silver Exchanges",
+    "OrdinanceName" : "Hours of operation",
+    "OrdinanceNumber" : "116.07",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17151"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Gold and Silver Exchanges",
+    "OrdinanceName" : "Cash transactions prohibited",
+    "OrdinanceNumber" : "116.08",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17154"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Scrapdealers and Scrapyards",
+    "OrdinanceName" : "Scrapdealers and Scrapyards — license required",
+    "OrdinanceNumber" : "116A.02",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17177"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Scrapdealers and Scrapyards",
+    "OrdinanceName" : "Daily reports to police department",
+    "OrdinanceNumber" : "116A.03",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17180"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Scrapdealers and Scrapyards",
+    "OrdinanceName" : "Records required; inspections",
+    "OrdinanceNumber" : "116A.04",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17192"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Scrapdealers and Scrapyards",
+    "OrdinanceName" : "Notice; effective date",
+    "OrdinanceNumber" : "116A.08",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17206"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Scrapdealers and Scrapyards",
+    "OrdinanceName" : "Period of retention",
+    "OrdinanceNumber" : "116A.09",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17209"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Leads Online Electronic Reporting Requirement",
+    "OrdinanceName" : "Electronic reporting requirement",
+    "OrdinanceNumber" : "116B.02",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17238"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Cellular and Wireless Communication Systems and Services",
+    "OrdinanceName" : "Grant of franchise",
+    "OrdinanceNumber" : "117.02",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-21880"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Cellular and Wireless Communication Systems and Services",
+    "OrdinanceName" : "Terms of franchise",
+    "OrdinanceNumber" : "117.03",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-21887"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Pedicabs",
+    "OrdinanceName" : "Identification of vehicles",
+    "OrdinanceNumber" : "118.02",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17439"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Pedicabs",
+    "OrdinanceName" : "Pedicabs — records",
+    "OrdinanceNumber" : "118.03",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17441"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Pedicabs",
+    "OrdinanceName" : "Property left in vehicles",
+    "OrdinanceNumber" : "118.04",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17443"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Pedicabs",
+    "OrdinanceName" : "Maximum load",
+    "OrdinanceNumber" : "118.06",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17452"
+  },
+  {
+    "Category" : "Parking",
+    "Chapter" : "Pedicabs",
+    "OrdinanceName" : "Parking restricted",
+    "OrdinanceNumber" : "118.07",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17454"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Pedicabs",
+    "OrdinanceName" : "Accident reports",
+    "OrdinanceNumber" : "118.08",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17456"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Pedicabs",
+    "OrdinanceName" : "Display of license",
+    "OrdinanceNumber" : "118.10",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17460"
+  },
+  {
+    "Category" : "Traffic (Vehicles)",
+    "Chapter" : "Pedicabs",
+    "OrdinanceName" : "List of drivers and requirements",
+    "OrdinanceNumber" : "118.11",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17462"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Pedicabs",
+    "OrdinanceName" : "Business licenses — license required",
+    "OrdinanceNumber" : "118.25",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17471"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Pedicabs",
+    "OrdinanceName" : "Bond or insurance as prerequisite",
+    "OrdinanceNumber" : "118.29",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17484"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Pedicabs",
+    "OrdinanceName" : "Previously issued licenses",
+    "OrdinanceNumber" : "118.31",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17497"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Pedicabs",
+    "OrdinanceName" : "Driver’s license — license required",
+    "OrdinanceNumber" : "118.45",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17500"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Pedicabs",
+    "OrdinanceName" : "Application and investigation",
+    "OrdinanceNumber" : "118.46",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17502"
+  },
+  {
+    "Category" : "Business",
+    "Chapter" : "Pedicabs",
+    "OrdinanceName" : "Denial or issuance of license",
+    "OrdinanceNumber" : "118.48",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17509"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Pedicabs",
+    "OrdinanceName" : "Owner’s responsibility",
+    "OrdinanceNumber" : "118.51",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17526"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Yard Sales",
+    "OrdinanceName" : "General provisions",
+    "OrdinanceNumber" : "119.01",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17533"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Offenses Against Public Peace and Decency",
+    "OrdinanceName" : "Acts prohibited",
+    "OrdinanceNumber" : "130.02",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17566"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Offenses Against Public Peace and Decency",
+    "OrdinanceName" : "Wearing hoods or masks in public places",
+    "OrdinanceNumber" : "130.20",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17570"
+  },
+  {
+    "Category" : "Alcohol",
+    "Chapter" : "Offenses Against Public Peace and Decency",
+    "OrdinanceName" : "Alcoholic beverages; possession and consumption",
+    "OrdinanceNumber" : "130.21",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17582"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Offenses Against Public Peace and Decency",
+    "OrdinanceName" : "Toxic glue",
+    "OrdinanceNumber" : "130.22",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17586"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Offenses Against Public Peace and Decency",
+    "OrdinanceName" : "Nudity in public place prohibited",
+    "OrdinanceNumber" : "130.23",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17596"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Offenses Against Public Peace and Decency",
+    "OrdinanceName" : "Discharge of weapons",
+    "OrdinanceNumber" : "130.24",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17623"
+  },
+  {
+    "Category" : "Minors",
+    "Chapter" : "Offenses Against Public Peace and Decency",
+    "OrdinanceName" : "Curfew",
+    "OrdinanceNumber" : "130.25",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17624"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Offenses Against Property",
+    "OrdinanceName" : "Abandoned air-tight containers",
+    "OrdinanceNumber" : "131.20",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17682"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Offenses Against Property",
+    "OrdinanceName" : "Posting advertisements on public or private property",
+    "OrdinanceNumber" : "131.21",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17685"
+  },
+  {
+    "Category" : "Criminal Mischief",
+    "Chapter" : "Offenses Against Property",
+    "OrdinanceName" : "Possession of graffiti materials",
+    "OrdinanceNumber" : "131.22",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17691"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Offenses Against Property",
+    "OrdinanceName" : "Climbing upon or jumping off bridges prohibited",
+    "OrdinanceNumber" : "131.23",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17697"
+  },
+  {
+    "Category" : "Miscellaneous Offenses",
+    "Chapter" : "Offenses Against Property",
+    "OrdinanceName" : "Spitting on sidewalks",
+    "OrdinanceNumber" : "131.24",
+    "OrdinanceURL" : "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky/0-0-0-17703"
+  }
+]
