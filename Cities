@@ -36,7 +36,7 @@
         {
           "name" : "Mopeds, Golf Carts, and Scooters",
           "symbol" : "moped.fill",
-          "url" : "https:\/\/www.lexingtonky.gov\/government\/departments-programs\/public-safety\/police\/mopeds-go-carts-scooters#:~:text=Because%20mopeds%20are%20considered%20vehicles,(30)%20mph%20are%20enforced"
+          "url" : "https://www.lexingtonky.gov/government/departments-programs/public-safety/police/mopeds-go-carts-scooters"
         },
         {
           "name" : "FCDC Website",
@@ -55,6 +55,41 @@
         }
       ]
     },
+    {
+  "name": "Newport",
+  "websites": [
+    {
+      "name": "Power Outage Map",
+      "symbol": "bolt",
+      "url": "https://outagemap.duke-energy.com/#/current-outages/ohky"
+    },
+    {
+      "name": "City Ordinances",
+      "symbol": "books.vertical",
+      "url": "https://codelibrary.amlegal.com/codes/newport/latest/newport_ky"
+    },
+    {
+      "name": "Pill Identifier Link",
+      "symbol": "pills",
+      "url": "https://www.drugs.com/imprints.php"
+    },
+    {
+      "name": "Jail Website",
+      "symbol": "lock",
+      "url": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Campbell_County_KY"
+    },
+    {
+      "name": "CourtNet",
+      "symbol": "folder.badge.person.crop",
+      "url": "https://kcoj.kycourts.net/kyecourts/Login"
+    },
+    {
+      "name": "EWarrants",
+      "symbol": "w.square",
+      "url": "https://ewarrants.ky.gov/Public/Login.aspx?ReturnUrl=%2f"
+    }
+  ]
+},
     {
       "name" : "Cold Spring",
       "websites" : [
