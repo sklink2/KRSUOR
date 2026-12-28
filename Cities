@@ -56,6 +56,41 @@
       ]
     },
     {
+  "name": "Covington",
+  "websites": [
+    {
+      "name": "Power Outage Map",
+      "symbol": "bolt",
+      "url": "https://outagemap.duke-energy.com/#/current-outages/ohky"
+    },
+    {
+      "name": "City Ordinances",
+      "symbol": "books.vertical",
+      "url": "https://codelibrary.amlegal.com/codes/covington/latest/overview"
+    },
+    {
+      "name": "Pill Identifier Link",
+      "symbol": "pills",
+      "url": "https://www.drugs.com/imprints.php"
+    },
+    {
+      "name": "Jail Website",
+      "symbol": "lock",
+      "url": "https://omsweb.public-safety-cloud.com/publicroster/KENTONCOKYDC"
+    },
+    {
+      "name": "CourtNet",
+      "symbol": "folder.badge.person.crop",
+      "url": "https://kcoj.kycourts.net/kyecourts/Login"
+    },
+    {
+      "name": "EWarrants",
+      "symbol": "w.square",
+      "url": "https://ewarrants.ky.gov/Public/Login.aspx?ReturnUrl=%2f"
+    }
+  ]
+},
+    {
   "name": "Newport",
   "websites": [
     {
